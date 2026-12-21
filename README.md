@@ -72,6 +72,7 @@
 
 ### Tool
 - [zepp-ts](https://github.com/tytydraco/zepp-ts) - Build tool that use typescript to develop zeppos-app.
+- [Band and Bip](https://github.com/Norulab/Band-and-Bip#amazfit-gtr-3-pro) - Python tool to build and validate five Zepp OS watch faces for the Amazfit GTR 3 Pro using Zeus CLI.
 
 ## App
 
